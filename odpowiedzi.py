@@ -1,3 +1,6 @@
+"""Autor: Bartosz -- szablony odpowiedzi Mikolaja (dziedziczenie po Odpowiedz)."""
+
+
 class Odpowiedz:
     def __init__(self, tekst):
         self._tekst = tekst

@@ -1,6 +1,8 @@
+"""Autor: Bartosz -- Mikolaj ma 10 odpowiedzi i losuje jedna."""
+
 import random
 
-from odpowiedzi_bartek import Odpowiedz, OdpowiedzDlaGrzecznych, OdpowiedzDlaMaluchow
+from odpowiedzi import Odpowiedz, OdpowiedzDlaGrzecznych, OdpowiedzDlaMaluchow
 
 
 class Mikolaj:

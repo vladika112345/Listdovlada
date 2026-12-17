@@ -1,10 +1,7 @@
-import os
-import sys
+"""Autor: Vlad -- menu programu. Uruchom: python main.py"""
 
-sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bartosz"))
-
-from list_do_mikolaja_vladek import ListDoMikolaja
-from poczta_vladek import Poczta
+from list_do_mikolaja import ListDoMikolaja
+from poczta import Poczta
 
 
 def wczytaj_wiek():
@@ -37,8 +34,7 @@ def main():
         elif wybor == "2":
             poczta.pokaz_historie()
         elif wybor == "3":
-            poczta.zapisz_do_pliku()
-            print("Zapisano do historia.txt")
+            poczta.zapisz_historie()
         elif wybor == "4":
             print("Wesołych Świąt!")
             break

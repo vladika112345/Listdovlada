@@ -1,15 +1,7 @@
-from mikolaj_bartek import Mikolaj
+"""Autor: Vlad -- Poczta wysyla listy do Mikolaja i pamieta historie."""
 
-
-class Archiwum:
-    def __init__(self, nazwa_pliku="historia.txt"):
-        self._nazwa_pliku = nazwa_pliku
-
-    def zapisz(self, historia):
-        with open(self._nazwa_pliku, "w", encoding="utf-8") as plik:
-            for numer, (list_, odpowiedz) in enumerate(historia, start=1):
-                plik.write(f"--- List nr {numer} ---\n{list_}\n{odpowiedz}\n\n")
-        return self._nazwa_pliku
+from archiwum import Archiwum
+from mikolaj import Mikolaj
 
 
 class Poczta:

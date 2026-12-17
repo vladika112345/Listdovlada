@@ -1,3 +1,6 @@
+"""Autor: Vlad -- klasa ListDoMikolaja (autor, wiek, tresc)."""
+
+
 class ListDoMikolaja:
     def __init__(self, autor, wiek, tresc):
         self._autor = autor
